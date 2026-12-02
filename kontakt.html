@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt und Support – Goochee Studio</title>
+  <meta name="description" content="So erreichst du Goochee Studio: Kontaktformular, E-Mail, Telefon und Postanschrift für Fragen zu D-SCENT, Lizenzen und Datenschutz.">
+  <meta name="theme-color" content="#30011e">
+  <meta name="tdm-reservation" content="1">
+  <meta name="tdm-policy" content="medien.html#tdm">
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/VT323-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <p class="project-note"><strong>Studienprojekt:</strong> Goochee Studio FlexCo und dieser Shop sind fiktiv (TU Wien, Daten- und Informatikrecht). Es finden keine echten Käufe statt.</p>
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/brand/goochee-wortbildmarke.svg" alt="Goochee Studio – zur Startseite" width="436" height="174">
+      </a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Shop</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+          <li><a class="cart-link" href="kasse.html">Warenkorb<span class="count" data-cart-count aria-hidden="true">0</span><span class="visually-hidden" data-cart-count-label>, leer</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt" tabindex="-1">
+<div class="wrap">
+      <div class="page-head">
+        <h1>Kontakt</h1>
+        <p>Fragen zum Kauf, Probleme mit dem Lizenzschlüssel oder einfach Feedback zu D-SCENT? Schreib uns – wir antworten in der Regel innerhalb von zwei Werktagen.</p>
+      </div>
+
+      <div class="contact-grid">
+        <section aria-labelledby="form-title">
+          <h2 id="form-title">Nachricht schreiben</h2>
+          <p class="meta">Pflichtfelder sind mit <span class="req" aria-hidden="true">*</span><span class="visually-hidden">Stern</span> markiert. Demo: Die Nachricht wird nicht gesendet.</p>
+
+          <div class="error-summary" tabindex="-1" hidden>
+            <h2>Es gibt Probleme</h2>
+            <ul></ul>
+          </div>
+
+          <form id="contact-form" class="form" novalidate>
+            <div class="form-row two">
+              <div class="field">
+                <label for="c-name">Name <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="c-name" name="name" autocomplete="name" required
+                       data-validate="text" data-label="deinen Namen" aria-describedby="c-name-error">
+                <span class="error-msg" id="c-name-error"></span>
+              </div>
+              <div class="field">
+                <label for="c-email">E-Mail-Adresse <span class="req" aria-hidden="true">*</span></label>
+                <input type="email" id="c-email" name="email" autocomplete="email" required
+                       data-validate="email" data-label="deine E-Mail-Adresse" aria-describedby="c-email-error">
+                <span class="error-msg" id="c-email-error"></span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="c-topic">Worum geht es? <span class="req" aria-hidden="true">*</span></label>
+              <select id="c-topic" name="topic" required data-validate="text" data-label="ein Thema" aria-describedby="c-topic-error">
+                <option value="">Bitte wählen</option>
+                <option>Frage zum Kauf</option>
+                <option>Lizenzschlüssel oder Download</option>
+                <option>Technisches Problem im Spiel</option>
+                <option>Datenschutzanfrage (z.&nbsp;B. Auskunft, Löschung)</option>
+                <option>Barrierefreiheit</option>
+                <option>Presse und Kooperationen</option>
+                <option>Sonstiges</option>
+              </select>
+              <span class="error-msg" id="c-topic-error"></span>
+            </div>
+            <div class="field">
+              <label for="c-msg">Nachricht <span class="req" aria-hidden="true">*</span></label>
+              <span class="hint" id="c-msg-hint">Bei technischen Problemen hilft uns: Gerät, Betriebssystem und was genau passiert.</span>
+              <textarea id="c-msg" name="message" rows="7" required data-validate="min10" data-label="eine Nachricht"
+                        aria-describedby="c-msg-hint c-msg-error"></textarea>
+              <span class="error-msg" id="c-msg-error"></span>
+            </div>
+            <p class="meta">Wir verwenden deine Angaben nur, um dir zu antworten, und löschen sie sechs Monate nach Erledigung. Mehr in der <a href="datenschutz.html#kontakt">Datenschutzerklärung</a>.</p>
+            <div class="btn-row">
+              <button type="submit" class="btn">Nachricht senden</button>
+            </div>
+          </form>
+
+          <div id="contact-done" class="success-box" hidden>
+            <h2 tabindex="-1">Danke für deine Nachricht!</h2>
+            <p>Im Echtbetrieb hätten wir sie jetzt erhalten und würden dir per E-Mail antworten. In dieser Demo wurde nichts gesendet.</p>
+            <button type="button" class="btn btn-secondary btn-small" id="contact-again">Neue Nachricht schreiben</button>
+          </div>
+        </section>
+
+        <aside aria-label="Kontaktdaten">
+          <div class="contact-card">
+            <h2>Goochee Studio</h2>
+            <address>
+              Goochee Studio FlexCo<br>
+              Musterstraße 1/6<br>
+              1040 Wien, Österreich
+            </address>
+            <dl class="prose" style="max-width:none">
+              <dt>E-Mail</dt><dd><a href="mailto:hallo@goochee.example">hallo@goochee.example</a></dd>
+              <dt>Datenschutz</dt><dd><a href="mailto:datenschutz@goochee.example">datenschutz@goochee.example</a></dd>
+              <dt>Telefon</dt><dd><a href="tel:+43100000000">+43 1 000 00 00</a><br>Mo–Do, 10–16 Uhr</dd>
+            </dl>
+            <p class="meta">Alle Kontaktdaten sind fiktiv (Studienprojekt).</p>
+          </div>
+          <div class="contact-card" style="margin-top:1.5rem">
+            <h2>Beschwerden</h2>
+            <p>Bei Problemen mit einer Bestellung schreib uns direkt; wir antworten binnen 14 Tagen. Wir nehmen an keinem Verfahren vor einer Verbraucherschlichtungsstelle teil.</p>
+            <p>Barrieren auf dieser Website? Siehe <a href="barrierefreiheit.html#feedback">Barrierefreiheitserklärung</a>.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h2>Goochee Studio</h2>
+          <address>
+            Goochee Studio FlexCo<br>
+            Musterstraße 1/6<br>
+            1040 Wien, Österreich<br>
+            <a href="mailto:hallo@goochee.example">hallo@goochee.example</a>
+          </address>
+        </div>
+        <nav aria-label="Rechtliches">
+          <h2>Rechtliches</h2>
+          <ul>
+            <li><a href="impressum.html">Impressum</a></li>
+            <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+            <li><a href="lizenz.html">Lizenzbedingungen (EULA)</a></li>
+            <li><a href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li>
+            <li><a href="medien.html">Medien &amp; Urheberrecht</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Hilfe">
+          <h2>Hilfe</h2>
+          <ul>
+            <li><a href="kontakt.html">Kontakt &amp; Support</a></li>
+            <li><a href="index.html#faq">Häufige Fragen</a></li>
+            <li><button type="button" class="linklike" data-open-consent>Cookie-Einstellungen</button></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Goochee Studio FlexCo. Alle Rechte vorbehalten.</p>
+        <p>Keine Verbindung zu Guccio Gucci S.p.A. – siehe <a href="ueber-uns.html#marken-pruefung">Markenprüfung</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="consent" id="consent" aria-labelledby="consent-title" aria-describedby="consent-desc">
+    <h2 id="consent-title" tabindex="-1" autofocus>Cookies &amp; Speicher</h2>
+    <p id="consent-desc">Wir speichern technisch notwendige Daten in deinem Browser (Warenkorb, deine Auswahl hier). Mit deiner Einwilligung messen wir zusätzlich anonymisiert, welche Seiten besucht werden. Du kannst deine Wahl jederzeit über „Cookie-Einstellungen“ im Seitenfuß ändern. Mehr dazu in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
+    <form method="dialog" class="consent-form">
+      <fieldset class="consent-options">
+        <legend class="visually-hidden">Kategorien</legend>
+        <div class="choice">
+          <input type="checkbox" id="c-necessary" checked disabled>
+          <label for="c-necessary"><strong>Notwendig</strong> (immer aktiv)<small>Warenkorb und Speicherung dieser Auswahl. Ohne diese Daten funktioniert der Shop nicht.</small></label>
+        </div>
+        <div class="choice">
+          <input type="checkbox" id="c-stats" name="stats">
+          <label for="c-stats"><strong>Statistik</strong> (optional)<small>Reichweitenmessung mit selbst gehostetem Analyse-Tool (simuliert), Cookie „_gs_stats“, 13 Monate.</small></label>
+        </div>
+      </fieldset>
+      <div class="btn-row">
+        <button type="submit" class="btn" value="necessary">Nur notwendige</button>
+        <button type="submit" class="btn btn-secondary" value="save">Auswahl speichern</button>
+        <button type="submit" class="btn" value="all">Alle akzeptieren</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Warenkorb und Kasse – Goochee Studio</title>
+  <meta name="description" content="Warenkorb und Bestellung der D-SCENT Vollversion bei Goochee Studio (Demo-Kasse, keine echte Zahlung).">
+  <meta name="theme-color" content="#30011e">
+  <meta name="tdm-reservation" content="1">
+  <meta name="tdm-policy" content="medien.html#tdm">
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/VT323-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <p class="project-note"><strong>Studienprojekt:</strong> Goochee Studio FlexCo und dieser Shop sind fiktiv (TU Wien, Daten- und Informatikrecht). Es finden keine echten Käufe statt.</p>
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/brand/goochee-wortbildmarke.svg" alt="Goochee Studio – zur Startseite" width="436" height="174">
+      </a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Shop</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a class="cart-link" href="kasse.html" aria-current="page">Warenkorb<span class="count" data-cart-count aria-hidden="true">0</span><span class="visually-hidden" data-cart-count-label>, leer</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt" tabindex="-1">
+<div class="wrap">
+      <div class="page-head">
+        <h1>Warenkorb &amp; Kasse</h1>
+        <p>Prüfe deine Bestellung und gib die Daten an, die wir für die Lieferung deines Lizenzschlüssels brauchen.</p>
+        <div class="callout info">
+          <p class="callout-title">Demo-Kasse</p>
+          <p>Dies ist ein Studienprojekt. Beim Bestellen wird nichts bezahlt und es werden keine Daten gesendet oder gespeichert. Der angezeigte Lizenzschlüssel ist zufällig erzeugt.</p>
+        </div>
+      </div>
+
+      <p id="cart-live" class="visually-hidden" role="status"></p>
+
+      <div data-checkout>
+        <div id="cart-empty" hidden>
+          <h2>Dein Warenkorb ist leer</h2>
+          <p><a href="index.html#kaufen">Zurück zum Shop und D-SCENT entdecken</a></p>
+        </div>
+
+        <div id="cart-filled" class="cart-grid" hidden>
+          <div>
+            <section aria-labelledby="cart-title">
+              <h2 id="cart-title">1. Warenkorb</h2>
+              <div class="cart-item">
+                <img src="assets/img/game/icon.png" width="96" height="96" alt="">
+                <div>
+                  <h3>D-SCENT – Vollversion</h3>
+                  <p class="meta">Digitale Lizenz · Android &amp; Windows · Einzelpreis 3,99&nbsp;€</p>
+                  <p>Summe: <strong id="line-total">3,99&nbsp;€</strong></p>
+                </div>
+                <div class="controls">
+                  <div class="field">
+                    <label for="cart-qty">Anzahl</label>
+                    <select id="cart-qty">
+                      <option value="1">1</option>
+                      <option value="2">2</option>
+                      <option value="3">3</option>
+                      <option value="4">4</option>
+                      <option value="5">5</option>
+                    </select>
+                  </div>
+                  <button type="button" class="btn btn-secondary btn-small" id="cart-remove">Entfernen<span class="visually-hidden">: D-SCENT aus dem Warenkorb</span></button>
+                </div>
+              </div>
+            </section>
+
+            <section aria-labelledby="form-title" style="margin-top:2.5rem">
+              <h2 id="form-title">2. Deine Daten</h2>
+              <p class="meta">Pflichtfelder sind mit <span class="req" aria-hidden="true">*</span><span class="visually-hidden">Stern</span> markiert. Wir fragen nur, was für Rechnung und Lieferung nötig ist (<a href="datenschutz.html#bestellung">Datenschutz</a>).</p>
+
+              <div class="error-summary" tabindex="-1" hidden>
+                <h2>Es gibt Probleme</h2>
+                <ul></ul>
+              </div>
+
+              <form id="checkout-form" class="form" novalidate>
+                <div class="field">
+                  <label for="email">E-Mail-Adresse <span class="req" aria-hidden="true">*</span></label>
+                  <span class="hint" id="email-hint">Hierhin schicken wir Rechnung und Lizenzschlüssel.</span>
+                  <input type="email" id="email" name="email" autocomplete="email" required
+                         data-validate="email" data-label="deine E-Mail-Adresse" aria-describedby="email-hint email-error">
+                  <span class="error-msg" id="email-error"></span>
+                </div>
+                <div class="form-row two">
+                  <div class="field">
+                    <label for="given">Vorname <span class="req" aria-hidden="true">*</span></label>
+                    <input type="text" id="given" name="given" autocomplete="given-name" required
+                           data-validate="text" data-label="deinen Vornamen" aria-describedby="given-error">
+                    <span class="error-msg" id="given-error"></span>
+                  </div>
+                  <div class="field">
+                    <label for="family">Nachname <span class="req" aria-hidden="true">*</span></label>
+                    <input type="text" id="family" name="family" autocomplete="family-name" required
+                           data-validate="text" data-label="deinen Nachnamen" aria-describedby="family-error">
+                    <span class="error-msg" id="family-error"></span>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="country">Land <span class="req" aria-hidden="true">*</span></label>
+                  <span class="hint" id="country-hint">Bestimmt den Umsatzsteuersatz auf der Rechnung.</span>
+                  <select id="country" name="country" autocomplete="country-name" required
+                          data-validate="text" data-label="dein Land" aria-describedby="country-hint country-error">
+                    <option value="">Bitte wählen</option>
+                    <option>Österreich</option>
+                    <option>Deutschland</option>
+                    <option>Schweiz</option>
+                    <option>Liechtenstein</option>
+                    <option>Anderes EU-Land</option>
+                  </select>
+                  <span class="error-msg" id="country-error"></span>
+                </div>
+
+                <fieldset data-validate-group data-msg="Bitte wähle eine Zahlungsart." aria-describedby="pay-error">
+                  <legend>Zahlungsart <span class="req" aria-hidden="true">*</span></legend>
+                  <p class="hint">Du wirst (in der echten Version) zum Zahlungsdienstleister weitergeleitet. Kartendaten geben wir hier nie ein.</p>
+                  <div class="choice"><input type="radio" id="pay-card" name="pay" value="karte"><label for="pay-card">Kredit- oder Debitkarte</label></div>
+                  <div class="choice"><input type="radio" id="pay-paypal" name="pay" value="paypal"><label for="pay-paypal">PayPal</label></div>
+                  <div class="choice"><input type="radio" id="pay-eps" name="pay" value="eps"><label for="pay-eps">eps-Überweisung</label></div>
+                  <span class="error-msg" id="pay-error"></span>
+                </fieldset>
+
+                <section aria-labelledby="confirm-title">
+                  <h2 id="confirm-title">3. Bestätigen</h2>
+                  <div class="field">
+                    <div class="choice">
+                      <input type="checkbox" id="consent-start" name="consent_start" required
+                             data-validate="checkbox" data-msg="Bitte stimme der sofortigen Bereitstellung zu, damit wir den Schlüssel liefern können."
+                             aria-describedby="consent-start-error">
+                      <label for="consent-start">Ich stimme ausdrücklich zu, dass Goochee Studio vor Ablauf der Rücktrittsfrist mit der Bereitstellung der digitalen Inhalte beginnt. Mir ist bekannt, dass ich dadurch mein Rücktrittsrecht verliere (§&nbsp;18 Abs.&nbsp;1 Z&nbsp;11 FAGG). <span class="req" aria-hidden="true">*</span></label>
+                    </div>
+                    <span class="error-msg" id="consent-start-error"></span>
+                  </div>
+                  <div class="field">
+                    <div class="choice">
+                      <input type="checkbox" id="eula" name="eula" required
+                             data-validate="checkbox" data-msg="Bitte akzeptiere die Lizenzbedingungen."
+                             aria-describedby="eula-error">
+                      <label for="eula">Ich habe die <a href="lizenz.html">Lizenzbedingungen (EULA)</a> gelesen und akzeptiere sie. <span class="req" aria-hidden="true">*</span></label>
+                    </div>
+                    <span class="error-msg" id="eula-error"></span>
+                  </div>
+                  <div class="field">
+                    <div class="choice">
+                      <input type="checkbox" id="newsletter" name="newsletter">
+                      <label for="newsletter">Freiwillig: Schickt mir den Studio-Newsletter (etwa 4× im Jahr). Abmeldung jederzeit über den Link in jeder E-Mail.</label>
+                    </div>
+                  </div>
+                </section>
+
+                <div class="btn-row">
+                  <button type="submit" class="btn">Zahlungspflichtig bestellen</button>
+                </div>
+                <p class="meta">Mit dem Klick auf „Zahlungspflichtig bestellen“ gibst du ein verbindliches Angebot ab (in dieser Demo ohne Folgen). Hinweise zur Verarbeitung deiner Daten findest du in der <a href="datenschutz.html#bestellung">Datenschutzerklärung</a>.</p>
+              </form>
+            </section>
+          </div>
+
+          <aside class="summary" aria-labelledby="sum-title">
+            <h2 id="sum-title">Übersicht</h2>
+            <dl>
+              <dt>D-SCENT Vollversion</dt><dd id="sum-items">1 × 3,99&nbsp;€</dd>
+              <dt>Netto</dt><dd id="sum-net">3,33&nbsp;€</dd>
+              <dt>USt. 20&nbsp;%</dt><dd id="sum-vat">0,67&nbsp;€</dd>
+              <dt>Lieferung</dt><dd>digital, 0,00&nbsp;€</dd>
+              <dt class="total">Gesamt</dt><dd class="total" id="sum-total">3,99&nbsp;€</dd>
+            </dl>
+            <p class="meta" style="margin-top:1rem">Verkäufer: Goochee Studio FlexCo, Wien. <a href="impressum.html">Impressum</a></p>
+          </aside>
+        </div>
+      </div>
+
+      <section id="order-done" class="success-box" hidden aria-labelledby="done-title" style="margin-bottom:4rem">
+        <h2 id="done-title" tabindex="-1">Danke für deine Bestellung!</h2>
+        <p>Bestellnummer: <strong id="order-no"></strong> · Betrag: <strong id="order-total"></strong></p>
+        <p>In der echten Version würden wir Rechnung und Lizenzschlüssel jetzt an <strong id="order-mail"></strong> senden. Dein simulierter Schlüssel:</p>
+        <ul id="order-keys" style="list-style:none;padding:0"></ul>
+        <p>Den Schlüssel gibst du beim ersten Start der Vollversion ein. Es gelten die <a href="lizenz.html">Lizenzbedingungen</a>.</p>
+        <p><a class="btn btn-secondary" href="index.html">Zurück zum Shop</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h2>Goochee Studio</h2>
+          <address>
+            Goochee Studio FlexCo<br>
+            Musterstraße 1/6<br>
+            1040 Wien, Österreich<br>
+            <a href="mailto:hallo@goochee.example">hallo@goochee.example</a>
+          </address>
+        </div>
+        <nav aria-label="Rechtliches">
+          <h2>Rechtliches</h2>
+          <ul>
+            <li><a href="impressum.html">Impressum</a></li>
+            <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+            <li><a href="lizenz.html">Lizenzbedingungen (EULA)</a></li>
+            <li><a href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li>
+            <li><a href="medien.html">Medien &amp; Urheberrecht</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Hilfe">
+          <h2>Hilfe</h2>
+          <ul>
+            <li><a href="kontakt.html">Kontakt &amp; Support</a></li>
+            <li><a href="index.html#faq">Häufige Fragen</a></li>
+            <li><button type="button" class="linklike" data-open-consent>Cookie-Einstellungen</button></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Goochee Studio FlexCo. Alle Rechte vorbehalten.</p>
+        <p>Keine Verbindung zu Guccio Gucci S.p.A. – siehe <a href="ueber-uns.html#marken-pruefung">Markenprüfung</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="consent" id="consent" aria-labelledby="consent-title" aria-describedby="consent-desc">
+    <h2 id="consent-title" tabindex="-1" autofocus>Cookies &amp; Speicher</h2>
+    <p id="consent-desc">Wir speichern technisch notwendige Daten in deinem Browser (Warenkorb, deine Auswahl hier). Mit deiner Einwilligung messen wir zusätzlich anonymisiert, welche Seiten besucht werden. Du kannst deine Wahl jederzeit über „Cookie-Einstellungen“ im Seitenfuß ändern. Mehr dazu in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
+    <form method="dialog" class="consent-form">
+      <fieldset class="consent-options">
+        <legend class="visually-hidden">Kategorien</legend>
+        <div class="choice">
+          <input type="checkbox" id="c-necessary" checked disabled>
+          <label for="c-necessary"><strong>Notwendig</strong> (immer aktiv)<small>Warenkorb und Speicherung dieser Auswahl. Ohne diese Daten funktioniert der Shop nicht.</small></label>
+        </div>
+        <div class="choice">
+          <input type="checkbox" id="c-stats" name="stats">
+          <label for="c-stats"><strong>Statistik</strong> (optional)<small>Reichweitenmessung mit selbst gehostetem Analyse-Tool (simuliert), Cookie „_gs_stats“, 13 Monate.</small></label>
+        </div>
+      </fieldset>
+      <div class="btn-row">
+        <button type="submit" class="btn" value="necessary">Nur notwendige</button>
+        <button type="submit" class="btn btn-secondary" value="save">Auswahl speichern</button>
+        <button type="submit" class="btn" value="all">Alle akzeptieren</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
